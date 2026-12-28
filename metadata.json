@@ -1,0 +1,6 @@
+{
+  "name": "Sử Địa 9 — Ôn Tập Trắc Nghiệm",
+  "description": "Ứng dụng giúp học thuộc câu hỏi trắc nghiệm Lịch sử và Địa lí lớp 9 học kì 1 với thẻ ghi nhớ, luyện tập và theo dõi tiến độ.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
